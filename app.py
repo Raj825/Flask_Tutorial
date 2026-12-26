@@ -1,4 +1,5 @@
 from flask import Flask
+from uuid import UUID
 
 app = Flask(__name__)
 
@@ -6,21 +7,31 @@ app = Flask(__name__)
 def home():
     return "This is home page"
 
-@app.route("/users")
-def users():
-    return "Welcome to user page"
 
-# Dynamic routing
+# URL converter
 
-@app.route("/user/<name>")
-def user(name):
-    return f"Hello {name}"
+# integer converter
+@app.route("/user/<int:id>")             
+def user(id):
+    return f"User id {id}"
 
-# Multiple dynamic parameters
+# string converter : <string : name>
 
-@app.route("/student/<name>/<course>")
-def student(name, course):
-    return f"{name} is learning {course}"
+# float converter
+@app.route("/price/<float:amount>")
+def price(amount):
+    return f"Price : {amount}"
+
+# Path converter
+@app.route("/files/<path:file_path>")
+def files(file_path):
+    return file_path
+
+# UUID converter
+@app.route("/student/<uuid:user_id>")
+def student(user_id):
+    return str(user_id)
+
 
 
 if __name__ == "__main__":
