@@ -8,11 +8,13 @@ def home():
     course = "Flask"
     city = "Delhi"
     age = 22
+    price = 500
     return render_template("index.html", 
                            name=name,
                            course=course,
                            city=city,
-                           age=age)
+                           age=age,
+                           price=price)
 
 if __name__ == "__main__":
     app.run(debug=True)
