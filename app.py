@@ -4,7 +4,15 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return render_template("index.html")
+    name = "Mohit"
+    course = "Flask"
+    city = "Delhi"
+    age = 22
+    return render_template("index.html", 
+                           name=name,
+                           course=course,
+                           city=city,
+                           age=age)
 
 if __name__ == "__main__":
     app.run(debug=True)
