@@ -4,17 +4,18 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    name = "Mohit"
-    course = "Flask"
-    city = "Delhi"
-    age = 22
-    price = 500
-    return render_template("index.html", 
-                           name=name,
-                           course=course,
-                           city=city,
-                           age=age,
-                           price=price)
+    is_logged_in = False
+    return render_template("index.html", is_logged_in=is_logged_in)
+
+
+
+    
+
+
+
+
+
+
 
 if __name__ == "__main__":
     app.run(debug=True)

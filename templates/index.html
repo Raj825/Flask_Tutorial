@@ -4,12 +4,11 @@
     <title>Hello World page</title>
 </head>
 <body>
-    <h1>Hello, {{ name | upper }}</h1>
-    <h2>Course:{{ course | lower }}</h2>
-    <h2>City:{{ city }}</h2>
-    <h2>Age:{{ age }}</h2>
-    <p>Total price: {{ price }}</p>
-    <p>GST included : {{ price+90 }}</p>
-    <p>{{ 10+20 }}</p>
+   <h1>Welcome</h1>
+   {% if is_logged_in %}
+   <h1>Welcome back!</h1>
+   {% else %}
+   <h1>Please login</h1>
+   {% endif %}
 </body>
 </html>
