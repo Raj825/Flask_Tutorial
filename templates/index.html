@@ -1,30 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <title>Hello World page</title>
-</head>
-<body>
-   
-   <!-- {% for item in items %}
-        HTML CODE
-        {% endfor %} -->
+{% extends "base.html" %}
 
-    <h1>Courses :</h1>
-    <ul>
-    {% for course in courses %}
-    <li>
-    <h2>{{loop.index}} {{course}}</h2>
-    </li>
-    {% endfor %}
-    </ul>
-    <br><br><hr>
 
-    
-    <ul>
-    {% for key,value in student.items() %}
-    <li>{{key}} : {{value}}</li>
-    {% endfor %}
-    </ul>
 
-</body>
-</html>
+{% block content %}
+<h2>Welcome to flask course</h2>
+<p>This is home page</p>
+
+
+
+{% endblock %}
