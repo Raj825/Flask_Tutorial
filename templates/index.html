@@ -3,11 +3,29 @@
 
 
 {% block content %}
+<div class="container">
 <h2>Welcome to flask course</h2>
-<button onclick="showMsg()">Click me</button>
-<img src="{{url_for('static',filename='images/logo2.png')}}" alt="">
+<button onclick="showMsg()" class="btn btn-danger">Click me</button>
 <p>This is home page</p>
+</div>
 
+<div class="container">
+    <div class="row">
+
+        <div class="col-md-4">
+            <div class="course-box">Course 1</div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="course-box">Course 2</div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="course-box">Course 3</div>
+        </div>
+
+    </div>
+</div>
 
 
 {% endblock %}
