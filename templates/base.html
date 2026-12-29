@@ -1,26 +1,23 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
+  <head>
     <title>Flask-Course</title>
-</head>
-<body>
+  </head>
+  <body>
     <header>
-        <h1>Codes</h1>
-    <nav>
-        <a href="/">Home</a>
-        <a href="/about">About</a>
-        <a href="/contact">Contact</a>
-    </nav>
-    </header><hr>
+      <h1>Codes</h1>
+      <hr>
+      {% include "components/navbar.html"%}
+    </header>
+    <hr />
 
     <main>
-        {% block content %}
+        {% block content %} 
         {% endblock %}
-    </main><hr>
+    </main>
+    <hr />
 
-    <footer>
-        <p>&copy; 2026 code with passion</p>
-    </footer>
+    {% include "components/footer.html"%}
     
-</body>
+  </body>
 </html>
