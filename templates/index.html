@@ -4,11 +4,27 @@
     <title>Hello World page</title>
 </head>
 <body>
-   <h1>Welcome</h1>
-   {% if is_logged_in %}
-   <h1>Welcome back!</h1>
-   {% else %}
-   <h1>Please login</h1>
-   {% endif %}
+   
+   <!-- {% for item in items %}
+        HTML CODE
+        {% endfor %} -->
+
+    <h1>Courses :</h1>
+    <ul>
+    {% for course in courses %}
+    <li>
+    <h2>{{loop.index}} {{course}}</h2>
+    </li>
+    {% endfor %}
+    </ul>
+    <br><br><hr>
+
+    
+    <ul>
+    {% for key,value in student.items() %}
+    <li>{{key}} : {{value}}</li>
+    {% endfor %}
+    </ul>
+
 </body>
 </html>

@@ -4,8 +4,18 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    is_logged_in = False
-    return render_template("index.html", is_logged_in=is_logged_in)
+    courses = [
+        "Python",
+        "Django",
+        "Flask",
+        "ReactJs"
+    ]
+    student = {
+        "name":"Rohit",
+        "course":"Flask",
+        "city":"Delhi"
+    }
+    return render_template("index.html",courses=courses, student=student)
 
 
 
