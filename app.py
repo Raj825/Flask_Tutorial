@@ -1,4 +1,4 @@
-from flask import Flask, render_template, request
+from flask import Flask, render_template, request, redirect, url_for
 
 app = Flask(__name__)
 
@@ -24,11 +24,13 @@ def contact():
             return "Email is required"
         if not age.isdigit():
             return "Age is required"
-        return "Registration successfull"
+        return redirect(url_for("success"))
    
     return render_template("contact.html")
 
-
+@app.route("/success")
+def success():
+    return "Registration successfull"
 
 
 
