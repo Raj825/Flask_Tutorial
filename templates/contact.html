@@ -4,23 +4,19 @@
 <form action="/contact" method="POST">
   <div>
     <label for="">Name: </label>
-    <input type="text" name="username" placeholder="Enter your Name" />
-    <br>
+    <input type="text" name="name" placeholder="Enter your Name" />
+  </div><br>
+  <div>
     <label for="">Email: </label>
     <input type="email" name="email" placeholder="Enter your Email" />
   </div> <br>
   <div>
-    <label for="">Message: </label>
-    <textarea name="message" placeholder="Enter your message"></textarea>
+    <label>Age: </label>
+    <input type="number" name="age" placeholder="Enter your age">
   </div>
+  
   <br>
-  <button type="submit">Send Message</button>
+  <button type="submit">Register</button>
 </form>
-
-<div>
-  <p>Name: {{name}}</p>
-  <p>Email: {{email}}</p>
-  <p>Message: {{message}}</p>
-</div>
 
 {% endblock %}
